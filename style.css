@@ -1,12 +1,12 @@
 body{
-    background-color: rgb(49, 6, 6);
+    background-color: rgb(7, 53, 59);
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 #card{
-    background-color: rgb(215, 198, 176);
+    background-color: rgb(243, 215, 189);
     border-radius: 20px;
     margin: 20px;
     padding: 15px;
@@ -33,4 +33,5 @@ h1{
     padding: 10px;
     background-color: white;
     border-radius: 25px;
+    margin-bottom: 20px;
 }
